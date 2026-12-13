@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s06j02q",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0ziq",
+  "name": "Scrim-s06j02t",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~03fp",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -10,6 +10,7 @@
   "dependencies": {
     "react": "19.0.0-rc-8b08e99e-20240713",
     "react-dom": "19.0.0-rc-8b08e99e-20240713",
+    "nanoid": "5.0.7",
     "vite": "latest"
   },
   "devDependencies": {
