@@ -1,19 +1,20 @@
-# Getting Started
-Install the dependencies and run the project
-```
+# Tenzies
+
+I built this dice game as part of Scrimba’s React course. Click a die to hold its value between rolls. You win when all ten dice show the same number and you’ve held them all.
+
+## What I learnt
+
+I learnt how to decide what to store in React state. I used `useState` to keep track of each die’s value, ID and held status. That gave me everything I needed to work out whether the player had won on each render.
+
+- **Components and props** — I built one reusable `Die` component. Each die gets its value, held status and click handler from `App`.
+- **Updating state** — I used the previous state, `map()` and the spread operator to reroll only the dice the player hadn’t held, leaving the original array unchanged.
+- **Stable keys** — I generated an ID for each die with `nanoid`. Even when two dice show the same number, React can tell them apart and my click handler can target the right one.
+- **Conditional rendering** — I used `every()` to check that all dice were held and their values matched. When both checks pass, the game shows confetti and the Roll button changes to New Game.
+- **Layout and styling** — I used CSS Grid to arrange the dice in two rows of five, Flexbox to centre the game and a green background to show which dice are held.
+
+## Run locally
+
+```sh
 npm install
 npm start
 ```
-
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
-
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could go further with one of our advanced courses 🚀
-
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
-Happy Coding!
